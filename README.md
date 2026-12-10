@@ -226,10 +226,6 @@ The bundle is called: yara-rule-bundle.json
 * The STIX 2.1 specification: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 * [Yara-Rules on GitHub](https://github.com/Yara-Rules/rules)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
